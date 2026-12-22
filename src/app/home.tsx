@@ -4,6 +4,7 @@ import Image from "next/image";
 import React from "react";
 import { Star } from "lucide-react";
 import TweetVideo from "@/components/TweetVideo";
+import { featuredVideos } from "@/data/featured-videos";
 import MyStory from "@/components/MyStory";
 
 type CareerItem = {
@@ -113,15 +114,6 @@ const misc: Misc[] = [
     date: "2021",
   }
 ];
-
-const featuredTweetIds = [
-  "1883264567985504575",
-  "1920811957986214208",
-  "1930122145650356566",
-  "1987505818678493485",
-  "1914694062122107386",
-];
-
 
 export default function Home() {
   return (
@@ -238,8 +230,8 @@ export default function Home() {
         <section className="text-left w-full flex gap-4 flex-col mt-4 py-4 border-t-2 border-zinc-800 rounded-e-md">
           <h2 className="text-xl font-bold">Featured Videos</h2>
           <div className="flex flex-col gap-6">
-            {featuredTweetIds.map((tweetId) => (
-              <TweetVideo key={tweetId} tweetId={tweetId} />
+            {featuredVideos.map((video) => (
+              <TweetVideo key={video.id} video={video} />
             ))}
           </div>
         </section>

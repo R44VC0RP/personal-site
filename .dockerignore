@@ -1,0 +1,9 @@
+.git
+.env*
+.next
+.vercel
+.vscode
+.x-cache
+node_modules
+*.pdf
+*.tsbuildinfo
